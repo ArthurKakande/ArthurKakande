@@ -19,18 +19,18 @@ I'm Arthur Kakande, i enjoy 🔬 turning data into insights and building intelli
 
 ### About Me
 
-- 🔭 I’m currently working on ["intellikit"](https://pypi.org/project/intellikit/) a Python library for building intelligent solutions (using Case-based Reasoning, Information Retrieval & NLP).
+- 🔭 I’m currently working on ["intellikit"](https://pypi.org/project/intellikit/), a Python library for building intelligent solutions (using Case-based Reasoning, Information Retrieval & NLP).
 - ⚡ I previously worked on [The Africa Knowledge Graph](https://africakg.streamlit.app/) (Feel free to use this [ontology created](https://github.com/ArthurKakande/AfricaKnowledgeGraphOntology), it's available on my Github).
 - 🌟 I'm interested in AI and Intelligent Systems
-- 💬 Ask me about Information retrieval, Semantic Technologies, Expert Systems, Natural Language understanding, ML, Distributed AI, etc.
+- 💬 Ask me about Information retrieval, Semantic Technologies, Experience-Based Systems, Case-Based Reasoning, Natural Language understanding, ML, Distributed AI, Multi-Agent Reinforcement Learning, etc.
 - 📫 How to reach me: https://twitter.com/arthurkakande
 
 ### My Skills
 
-- Programming languages: R, Python, Java, SQL
-- Frameworks and libraries: Streamlit, R Shiny, Tensorflow, Langchain
-- Tools and technologies: Protege, GraphDB
-- Databases: PostgreSQL
+- Programming languages: R, Python, Java, SQL, SPARQL, etc.
+- Frameworks and libraries: Streamlit, R Shiny, Tensorflow, Langchain, CrewAI, LangGraph, Flask, Javascript, FastAPI, SUMO, etc.
+- Tools and technologies: Protege, GraphDB, Rapid Miner, etc.
+- Databases: PostgreSQL, Apache Cassandra, etc. 
 - Other skills: Statistical Analysis
 
 <!--
