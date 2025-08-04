@@ -22,7 +22,7 @@ I'm Arthur Kakande, i enjoy 🔬 turning data into insights and building intelli
 - 🔭 I’m currently working on ["intellikit"](https://pypi.org/project/intellikit/), a Python library for building intelligent solutions (using Case-based Reasoning, Information Retrieval & NLP).
 - ⚡ I previously worked on [The Africa Knowledge Graph](https://africakg.streamlit.app/) (Feel free to use this [ontology created](https://github.com/ArthurKakande/AfricaKnowledgeGraphOntology), it's available on my Github).
 - 🌟 I'm interested in AI and Intelligent Systems
-- 💬 Ask me about Information retrieval, Semantic Technologies, Experience-Based Systems, Case-Based Reasoning, Natural Language understanding, ML, Distributed AI, Multi-Agent Reinforcement Learning, etc.
+- 💬  Ask me about: Information retrieval, Semantic Technologies, Experience-Based Systems (Case-Based Reasoning), Natural Language Understanding, Machine Learning, Distributed Artificial Intelligence (Multi-Agent Systems), Multi-Agent Reinforcement Learning (MARL), Distributed Databases, etc.
 - 📫 How to reach me: https://twitter.com/arthurkakande
 
 ### My Skills
